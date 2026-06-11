@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>5Tot AI Assistant UI Mockup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">5T</div>
+          <div>
+            <h1>5Tot AI Assistant</h1>
+            <p>MVP mockup</p>
+          </div>
+        </div>
+
+        <nav class="screen-nav" aria-label="Chọn màn hình">
+          <button class="nav-button active" data-screen="student">
+            <span>01</span>
+            Sinh viên tự kiểm
+          </button>
+          <button class="nav-button" data-screen="officer">
+            <span>02</span>
+            Dashboard cán bộ
+          </button>
+        </nav>
+
+      </aside>
+
+      <main class="workspace">
+        <section class="screen student-screen active" id="student-screen">
+          <header class="topbar">
+            <div>
+              <p class="eyebrow">Không gian sinh viên</p>
+              <h2>Tự kiểm hồ sơ Sinh viên 5 tốt</h2>
+            </div>
+            <div class="top-actions">
+              <button class="ghost-button">Lưu nháp</button>
+              <button class="primary-button">Nộp hồ sơ</button>
+              <div class="avatar">NA</div>
+            </div>
+          </header>
+
+          <div class="student-grid">
+            <section class="card profile-card">
+              <div class="section-title">
+                <h3>Thông tin hồ sơ</h3>
+                <span class="badge blue">SV5T cấp trường</span>
+              </div>
+              <div class="profile-row">
+                <span>Họ tên</span>
+                <strong>Trần Mạnh An</strong>
+              </div>
+              <div class="profile-row">
+                <span>Trường</span>
+                <strong>Quốc tế</strong>
+              </div>
+              <div class="profile-row">
+                <span>Tiến độ</span>
+                <strong>3/5 tiêu chí đạt</strong>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="summary-strip">
+                <div>
+                  <strong>08</strong>
+                  <span>minh chứng</span>
+                </div>
+                <div>
+                  <strong>02</strong>
+                  <span>cần bổ sung</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="card upload-card">
+              <div class="section-title">
+                <h3>Upload minh chứng</h3>
+                <span class="badge green">OCR sẵn sàng</span>
+              </div>
+              <div class="dropzone">
+                <div class="upload-icon">↑</div>
+                <strong>Kéo thả file vào đây</strong>
+                <p>PDF, ảnh giấy chứng nhận, bảng điểm, minh chứng hoạt động</p>
+                <button class="secondary-button">Chọn file</button>
+              </div>
+              <div class="file-list">
+                <div class="file-item">
+                  <span class="file-dot green"></span>
+                  Giay-chung-nhan-tinh-nguyen.pdf
+                </div>
+                <div class="file-item">
+                  <span class="file-dot amber"></span>
+                  Bang-diem-hoc-ky-gan-nhat.pdf
+                </div>
+                <div class="file-item">
+                  <span class="file-dot red"></span>
+                  Minh-chung-hoi-nhap.jpg
+                </div>
+              </div>
+            </section>
+
+            <section class="card chat-card">
+              <div class="section-title">
+                <h3>Chatbot hỏi đáp tiêu chí</h3>
+                <span class="badge blue">Smartbot</span>
+              </div>
+              <div class="chat-window">
+                <div class="message user">
+                  Minh chứng hoạt động tình nguyện này có phù hợp tiêu chí không?
+                </div>
+                <div class="message ai">
+                  Có thể phù hợp nhóm tiêu chí Tình nguyện tốt nếu minh chứng có thời gian,
+                  đơn vị xác nhận và vai trò tham gia rõ ràng.
+                </div>
+                <div class="message user">
+                  Hồ sơ của em còn thiếu phần nào?
+                </div>
+                <div class="message ai">
+                  Bạn cần bổ sung minh chứng Hội nhập và giấy xác nhận rèn luyện để hoàn thiện
+                  tiêu chí Đạo đức tốt.
+                </div>
+              </div>
+              <div class="chat-input">
+                <span>Nhập câu hỏi về tiêu chí...</span>
+                <button>Gửi</button>
+              </div>
+            </section>
+
+            <section class="card status-card">
+              <div class="section-title">
+                <h3>Trạng thái 5 tiêu chí</h3>
+                <span class="badge amber">Cần bổ sung</span>
+              </div>
+              <div class="criteria-list">
+                <div class="criteria-row">
+                  <span>Học tập tốt</span>
+                  <b class="status success">Đạt</b>
+                </div>
+                <div class="criteria-row">
+                  <span>Đạo đức tốt</span>
+                  <b class="status warning">Cần bổ sung</b>
+                </div>
+                <div class="criteria-row">
+                  <span>Tình nguyện tốt</span>
+                  <b class="status success">Đạt</b>
+                </div>
+                <div class="criteria-row">
+                  <span>Hội nhập tốt</span>
+                  <b class="status danger">Chưa đạt</b>
+                </div>
+                <div class="criteria-row">
+                  <span>Thể lực tốt</span>
+                  <b class="status warning">Cần bổ sung</b>
+                </div>
+              </div>
+            </section>
+
+            <section class="card checklist-card">
+              <div class="section-title">
+                <h3>Checklist cần hoàn thiện</h3>
+                <span class="badge gray">4 việc</span>
+              </div>
+              <label class="task done">
+                <input type="checkbox" checked />
+                Bổ sung giấy chứng nhận hoạt động tình nguyện
+              </label>
+              <label class="task">
+                <input type="checkbox" />
+                Thêm minh chứng hoạt động hội nhập
+              </label>
+              <label class="task">
+                <input type="checkbox" />
+                Xin xác nhận rèn luyện từ khoa
+              </label>
+              <label class="task">
+                <input type="checkbox" />
+                Kiểm tra lại giấy chứng nhận thể lực
+              </label>
+            </section>
+          </div>
+        </section>
+
+        <section class="screen officer-screen" id="officer-screen">
+          <header class="topbar">
+            <div>
+              <p class="eyebrow">Không gian cán bộ Hội</p>
+              <h2>Dashboard rà soát hồ sơ</h2>
+            </div>
+            <div class="search-box">Tìm sinh viên, mã hồ sơ...</div>
+            <div class="top-actions">
+              <button class="ghost-button">Xuất báo cáo</button>
+              <div class="avatar">CB</div>
+            </div>
+          </header>
+
+          <div class="officer-grid">
+            <aside class="card filters-card">
+              <h3>Bộ lọc rà soát</h3>
+              <label>
+                Trạng thái
+                <select>
+                  <option>Tất cả</option>
+                  <option>Cần bổ sung</option>
+                  <option>Cần kiểm tra lại</option>
+                </select>
+              </label>
+              <label>
+                Tiêu chí
+                <select>
+                  <option>Tất cả tiêu chí</option>
+                  <option>Học tập tốt</option>
+                  <option>Hội nhập tốt</option>
+                </select>
+              </label>
+              <label>
+                Đơn vị
+                <select>
+                  <option>Tất cả khoa/trường</option>
+                  <option>Trường Quốc Tế</option>
+                  <option>Khoa Kinh tế</option>
+                </select>
+              </label>
+              <button class="primary-button wide">Áp dụng lọc</button>
+            </aside>
+
+            <section class="kpi-row">
+              <div class="kpi-card">
+                <span>Tổng hồ sơ</span>
+                <strong>128</strong>
+              </div>
+              <div class="kpi-card">
+                <span>Đủ sơ bộ</span>
+                <strong class="green-text">64</strong>
+              </div>
+              <div class="kpi-card">
+                <span>Cần bổ sung</span>
+                <strong class="amber-text">42</strong>
+              </div>
+              <div class="kpi-card">
+                <span>Cần kiểm tra</span>
+                <strong class="red-text">22</strong>
+              </div>
+            </section>
+
+            <section class="card dossier-table-card">
+              <div class="section-title">
+                <h3>Danh sách hồ sơ</h3>
+                <span class="badge blue">AI đã phân loại sơ bộ</span>
+              </div>
+              <table>
+                <thead>
+                  <tr>
+                    <th>Sinh viên</th>
+                    <th>Khoa/Trường</th>
+                    <th>Tiêu chí thiếu</th>
+                    <th>Minh chứng</th>
+                    <th>Trạng thái</th>
+                    <th>Ưu tiên</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr class="selected">
+                    <td>Trần Mạnh An</td>
+                    <td>Quốc tế</td>
+                    <td>Hội nhập</td>
+                    <td>8 file</td>
+                    <td><span class="status warning">Cần bổ sung</span></td>
+                    <td>Cao</td>
+                  </tr>
+                  <tr>
+                    <td>Trần Thị Bình</td>
+                    <td>Kinh tế</td>
+                    <td>Không</td>
+                    <td>6 file</td>
+                    <td><span class="status success">Đủ sơ bộ</span></td>
+                    <td>Thấp</td>
+                  </tr>
+                  <tr>
+                    <td>Lê Minh Châu</td>
+                    <td>Truyền thông</td>
+                    <td>Đạo đức</td>
+                    <td>3 file</td>
+                    <td><span class="status danger">Kiểm tra lại</span></td>
+                    <td>Cao</td>
+                  </tr>
+                  <tr>
+                    <td>Phạm Gia Huy</td>
+                    <td>Y dược</td>
+                    <td>Thể lực</td>
+                    <td>5 file</td>
+                    <td><span class="status warning">Cần bổ sung</span></td>
+                    <td>Trung bình</td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <aside class="card review-panel">
+              <div class="section-title">
+                <h3>Tóm tắt minh chứng</h3>
+                <span class="badge blue">SmartReader</span>
+              </div>
+              <div class="selected-profile">
+                <strong>Trần Mạnh An</strong>
+                <span>Hồ sơ #SV5T-0241</span>
+              </div>
+              <ul class="summary-list">
+                <li>Có giấy chứng nhận tình nguyện, đơn vị xác nhận rõ.</li>
+                <li>Bảng điểm đạt điều kiện học tập.</li>
+                <li>Thiếu minh chứng hội nhập quốc tế.</li>
+                <li>Giấy xác nhận rèn luyện cần cán bộ kiểm chứng lại.</li>
+              </ul>
+              <label class="review-note">
+                Ghi chú rà soát
+                <textarea>Yêu cầu sinh viên bổ sung minh chứng hội nhập và xác nhận rèn luyện từ khoa.</textarea>
+              </label>
+              <div class="action-stack">
+                <button class="warning-button">Yêu cầu bổ sung</button>
+                <button class="danger-button">Cần kiểm tra lại</button>
+                <button class="success-button">Đủ điều kiện sơ bộ</button>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
